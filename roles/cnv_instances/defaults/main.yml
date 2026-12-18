@@ -22,6 +22,10 @@ openshift_cnv_instance_numeration: '%d'
 openshift_cnv_delete_retries: 20
 openshift_cnv_delete_delay: 60
 
+# Polling budget for a created VM to reach Running (independent of API retries).
+cnv_instances_vm_running_retries: 30
+cnv_instances_vm_running_delay: 10
+
 # Retries and delay variable
 openshift_cnv_retries: 6
 openshift_cnv_delay: 10
